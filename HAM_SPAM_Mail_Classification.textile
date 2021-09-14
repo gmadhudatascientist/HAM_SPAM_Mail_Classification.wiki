@@ -1,6 +1,7 @@
 This is a PoC project. The goal of the project.
 is to classify the mail is HAM or SPAM. We tried different classifiers.
 but finally we found that the Naive bayes algorithm is giving good accuracy compared to all models.
+
 Steps involved to solve this problem:
 1. Import the libraries
 2. Load the dataset
